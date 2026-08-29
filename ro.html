@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Street Mohali | Luxury Commercial Spaces & SOHO Suites</title>
+  <meta name="description" content="Premium commercial spaces at pocket-friendly rents, strategically located on Airport Road, Sector 74A, Mohali." />
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0B0F19',
+            slateSurface: '#161F30',
+            slateBorder: '#222F46',
+            gold: {
+              300: '#F3E5AB',
+              400: '#E5C158',
+              500: '#D4AF37',
+              600: '#AA8820',
+            },
+            emeraldAccent: '#10B981',
+            ivory: '#F9FAFB',
+            coolSilver: '#9CA3AF'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          animation: {
+            'kenburns': 'kenburns 28s ease-in-out infinite alternate',
+            'float': 'float 6s ease-in-out infinite',
+            'pulse-subtle': 'pulseSubtle 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'shimmer': 'shimmer 2.5s infinite linear',
+          },
+          keyframes: {
+            kenburns: {
+              '0%': { transform: 'scale(1) translate(0, 0)' },
+              '100%': { transform: 'scale(1.12) translate(-2%, -2%)' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-10px)' },
+            },
+            pulseSubtle: {
+              '0%, 100%': { opacity: 1 },
+              '50%': { opacity: 0.5 },
+            },
+            shimmer: {
+              '0%': { backgroundPosition: '-200% 0' },
+              '100%': { backgroundPosition: '200% 0' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- GSAP & ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B0F19;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #222F46;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D4AF37;
+    }
+
+    /* Range Input Customization */
+    input[type=range] {
+      -webkit-appearance: none;
+      background: #222F46;
+      height: 6px;
+      border-radius: 9999px;
+    }
+    input[type=range]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      height: 22px;
+      width: 22px;
+      border-radius: 50%;
+      background: #D4AF37;
+      cursor: pointer;
+      box-shadow: 0 0 12px rgba(212, 175, 55, 0.6);
+      transition: transform 0.15s ease-in-out;
+    }
+    input[type=range]::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+    }
+
+    /* Noise Texture Overlay */
+    .bg-noise {
+      background-image: radial-gradient(rgba(212, 175, 55, 0.03) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+
+    /* Glass Effect */
+    .glass-panel {
+      background: rgba(22, 31, 48, 0.7);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(212, 175, 55, 0.12);
+    }
+    .glass-panel-hover {
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .glass-panel-hover:hover {
+      border-color: rgba(212, 175, 55, 0.4);
+      transform: translateY(-4px);
+      box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.5), 0 0 15px rgba(212, 175, 55, 0.1);
+    }
+  </style>
+</head>
+
+<body class="bg-obsidian text-ivory font-sans antialiased overflow-x-hidden selection:bg-gold-500 selection:text-obsidian bg-noise">
+
+  <!-- ==================== HEADER & NAVBAR ==================== -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-5 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <!-- Monogram Logo -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-full border border-gold-500/40 flex items-center justify-center bg-slateSurface/60 backdrop-blur-md group-hover:border-gold-400 group-hover:scale-105 transition-all duration-300">
+          <span class="font-serif text-lg font-bold text-gold-400 tracking-tighter">RS</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-serif text-xl tracking-[0.22em] font-medium text-ivory uppercase group-hover:text-gold-300 transition-colors">Royal Street</span>
+          <span class="text-[9px] uppercase tracking-[0.3em] text-coolSilver/80 font-sans">Sector 74A · Mohali</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Items -->
+      <nav class="hidden lg:flex items-center gap-8 text-xs uppercase tracking-[0.18em] text-coolSilver">
+        <a href="#concept" class="hover:text-gold-400 transition-colors py-1">The Concept</a>
+        <a href="#spaces" class="hover:text-gold-400 transition-colors py-1">The Spaces</a>
+        <a href="#calculator" class="hover:text-gold-400 transition-colors py-1">Interactive Calculator</a>
+        <a href="#location" class="hover:text-gold-400 transition-colors py-1">Location USP</a>
+        <a href="#amenities" class="hover:text-gold-400 transition-colors py-1">Amenities</a>
+      </nav>
+
+      <!-- CTA Button & Mobile Trigger -->
+      <div class="flex items-center gap-4">
+        <button onclick="openModal()" class="relative hidden sm:inline-flex items-center justify-center px-6 py-2.5 text-xs font-semibold tracking-widest text-gold-400 uppercase transition-all duration-300 border border-gold-500/40 rounded-full hover:bg-gold-500 hover:text-obsidian hover:shadow-[0_0_20px_rgba(212,175,55,0.4)] group overflow-hidden">
+          <span class="relative z-10 flex items-center gap-2">
+            Inquire Now
+            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
+          </span>
+        </button>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button id="mobile-menu-btn" class="lg:hidden p-2 text-coolSilver hover:text-gold-400 focus:outline-none" aria-label="Toggle Navigation">
+          <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Slide-Over -->
+  <div id="mobile-menu" class="fixed inset-0 z-40 bg-obsidian/95 backdrop-blur-2xl flex flex-col justify-center px-8 transition-all duration-500 opacity-0 pointer-events-none lg:hidden">
+    <div class="space-y-6 text-center">
+      <div class="mb-4">
+        <span class="font-serif text-3xl font-bold tracking-widest text-gold-400">ROYAL STREET</span>
+        <p class="text-xs text-coolSilver mt-1">Airport Road, Sector 74A, Mohali</p>
+      </div>
+      <a href="#concept" class="mobile-nav-link block font-serif text-2xl text-ivory hover:text-gold-400 py-2">The Concept</a>
+      <a href="#spaces" class="mobile-nav-link block font-serif text-2xl text-ivory hover:text-gold-400 py-2">The Spaces</a>
+      <a href="#calculator" class="mobile-nav-link block font-serif text-2xl text-ivory hover:text-gold-400 py-2">Cost Calculator</a>
+      <a href="#location" class="mobile-nav-link block font-serif text-2xl text-ivory hover:text-gold-400 py-2">Location USP</a>
+      <a href="#amenities" class="mobile-nav-link block font-serif text-2xl text-ivory hover:text-gold-400 py-2">Amenities</a>
+      <div class="pt-6">
+        <button onclick="openModal(); closeMobileMenu();" class="w-full py-3.5 text-xs font-semibold tracking-widest uppercase bg-gold-500 text-obsidian rounded-full shadow-lg hover:bg-gold-400">
+          Inquire Now
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="concept" class="relative min-h-screen flex items-center justify-center pt-28 pb-16 px-6 md:px-12 overflow-hidden">
+    <!-- Ambient Radial Glow -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gold-500/5 rounded-full blur-[140px] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+      <!-- Left Column: Editorial Content -->
+      <div class="lg:col-span-7 space-y-6 z-10">
+        <div class="hero-stagger flex items-center gap-3">
+          <span class="h-[1px] w-8 bg-gold-500"></span>
+          <span class="text-xs font-semibold tracking-[0.25em] text-gold-400 uppercase">Society · Sophistication · Space</span>
+        </div>
+
+        <h1 class="hero-stagger font-serif text-4xl sm:text-6xl md:text-7xl font-light text-ivory tracking-tight leading-[1.08]">
+          Where Luxury <br />
+          <span class="italic font-normal text-gold-300">Meets Business</span> in Mohali.
+        </h1>
+
+        <p class="hero-stagger text-base md:text-lg text-coolSilver max-w-xl font-light leading-relaxed">
+          Conceptually designed premium retail counters, lifestyle makeover spaces, and boutique office suites on Airport Road, Sector 74A. Strategic commercial elegance tailored for growth.
+        </p>
+
+        <div class="hero-stagger flex flex-wrap items-center gap-4 pt-2">
+          <a href="#spaces" class="px-8 py-3.5 rounded-full bg-gold-500 text-obsidian text-xs font-bold uppercase tracking-widest hover:bg-gold-400 transition-all shadow-[0_0_25px_rgba(212,175,55,0.3)] flex items-center gap-2">
+            Explore Spaces
+            <i data-lucide="chevron-down" class="w-4 h-4"></i>
+          </a>
+          <a href="#calculator" class="px-8 py-3.5 rounded-full border border-slateBorder text-ivory text-xs font-semibold uppercase tracking-widest hover:border-gold-500/50 hover:text-gold-300 transition-all glass-panel">
+            Calculate Rent
+          </a>
+        </div>
+
+        <!-- Metric Badges -->
+        <div class="hero-stagger pt-8 grid grid-cols-3 gap-4 border-t border-slateBorder/60 max-w-lg">
+          <div>
+            <p class="font-serif text-2xl md:text-3xl font-medium text-gold-300">₹50K<span class="text-xs text-coolSilver font-sans">/mo</span></p>
+            <p class="text-[11px] text-coolSilver tracking-wider uppercase mt-0.5">Retail Starting</p>
+          </div>
+          <div>
+            <p class="font-serif text-2xl md:text-3xl font-medium text-gold-300">₹25K<span class="text-xs text-coolSilver font-sans">/mo</span></p>
+            <p class="text-[11px] text-coolSilver tracking-wider uppercase mt-0.5">Office Starting</p>
+          </div>
+          <div>
+            <p class="font-serif text-2xl md:text-3xl font-medium text-emeraldAccent">0 KM</p>
+            <p class="text-[11px] text-coolSilver tracking-wider uppercase mt-0.5">To Highway</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Visual Architectural Frame -->
+      <div class="lg:col-span-5 relative">
+        <div class="relative w-full aspect-[4/5] rounded-2xl overflow-hidden border border-gold-500/20 shadow-2xl glass-panel group">
+          <!-- Architectural Image Simulation with Ken Burns -->
+          <img
+            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+            alt="Royal Street Mohali Commercial Architecture"
+            class="w-full h-full object-cover animate-kenburns filter brightness-90 contrast-105"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-transparent"></div>
+
+          <!-- Floating Interactive Tag -->
+          <div class="absolute bottom-6 left-6 right-6 p-4 rounded-xl glass-panel border border-gold-500/30 animate-float backdrop-blur-md">
+            <div class="flex items-center justify-between">
+              <div>
+                <span class="text-[10px] uppercase tracking-widest text-gold-400 font-semibold block">Exclusive Project</span>
+                <p class="text-sm font-serif font-medium text-ivory">Sector 74A, Airport Road</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-emeraldAccent/20 text-emeraldAccent text-[10px] font-bold tracking-wider uppercase border border-emeraldAccent/30">
+                Active Leasing
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SPACE SELECTOR & FLOOR VISUALIZER ==================== -->
+  <section id="spaces" class="py-24 px-6 md:px-12 relative border-t border-slateBorder/50">
+    <div class="max-w-7xl mx-auto space-y-16">
+      
+      <div class="text-center max-w-2xl mx-auto space-y-3">
+        <span class="text-xs font-semibold tracking-[0.25em] text-gold-400 uppercase">Tailored Typologies</span>
+        <h2 class="font-serif text-3xl md:text-5xl font-light text-ivory">The Commercial Collection</h2>
+        <p class="text-sm text-coolSilver leading-relaxed">
+          Engineered for maximum footfall, double-height visual presence, and versatile corporate workspace operations.
+        </p>
+
+        <!-- Toggle Switch -->
+        <div class="pt-4 flex justify-center">
+          <div class="inline-flex p-1 rounded-full bg-slateSurface border border-slateBorder">
+            <button id="tab-retail" onclick="switchSpaceTab('retail')" class="px-6 py-2.5 rounded-full text-xs font-semibold tracking-wider transition-all duration-300 bg-gold-500 text-obsidian shadow-md">
+              🛍️ Retail Counters
+            </button>
+            <button id="tab-office" onclick="switchSpaceTab('office')" class="px-6 py-2.5 rounded-full text-xs font-semibold tracking-wider text-coolSilver hover:text-ivory transition-all duration-300">
+              💼 Office Suites / SOHO
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Content Area -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Dynamic Space Cards (Left 7 Cols) -->
+        <div class="lg:col-span-7 flex flex-col justify-center">
+          
+          <!-- Retail Details Card -->
+          <div id="card-retail" class="glass-panel p-8 md:p-10 rounded-2xl border border-gold-500/20 space-y-6 transition-all duration-500">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-gold-500/10 text-gold-400 text-xs font-semibold uppercase tracking-wider border border-gold-500/20">
+                Ground & 1st Floor
+              </span>
+              <span class="text-sm font-serif text-coolSilver">Starting from <strong class="text-gold-300 font-semibold text-lg">₹50,000</strong> / month</span>
+            </div>
+
+            <h3 class="font-serif text-3xl font-medium text-ivory">High-Footfall Retail Counters</h3>
+            <p class="text-sm text-coolSilver leading-relaxed">
+              Expansive ~1,000 sq. ft. commercial units boasting wide architectural frontages and soaring glass facades. Specifically created for flagship fashion brands, gourmet cafés, luxury salons, and high-end boutique showrooms seeking prominent brand visibility along Airport Road.
+            </p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-4 border-t border-slateBorder/60">
+              <div class="p-3 rounded-lg bg-obsidian/40 border border-slateBorder/40">
+                <span class="text-[10px] uppercase text-coolSilver">Typical Size</span>
+                <p class="text-sm font-semibold text-ivory">~1,000 Sq. Ft.</p>
+              </div>
+              <div class="p-3 rounded-lg bg-obsidian/40 border border-slateBorder/40">
+                <span class="text-[10px] uppercase text-coolSilver">Frontage</span>
+                <p class="text-sm font-semibold text-ivory">Double Height Glass</p>
+              </div>
+              <div class="p-3 rounded-lg bg-obsidian/40 border border-slateBorder/40">
+                <span class="text-[10px] uppercase text-coolSilver">Ideal For</span>
+                <p class="text-sm font-semibold text-ivory">Cafes, Boutiques, Salons</p>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <button onclick="setCalculatorAndScroll('retail', 1000)" class="text-xs font-semibold tracking-widest text-gold-400 uppercase flex items-center gap-2 hover:text-gold-300">
+                Customize this unit in calculator <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Office Details Card (Hidden Initially) -->
+          <div id="card-office" class="glass-panel p-8 md:p-10 rounded-2xl border border-gold-500/20 space-y-6 hidden transition-all duration-500">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-gold-500/10 text-gold-400 text-xs font-semibold uppercase tracking-wider border border-gold-500/20">
+                Floors 2 to 5
+              </span>
+              <span class="text-sm font-serif text-coolSilver">Starting from <strong class="text-gold-300 font-semibold text-lg">₹25,000</strong> / month</span>
+            </div>
+
+            <h3 class="font-serif text-3xl font-medium text-ivory">Flexible SOHO & Corporate Suites</h3>
+            <p class="text-sm text-coolSilver leading-relaxed">
+              Semi-furnished, plug-and-play boutique office suites tailored for tech startups, marketing agencies, venture studios, and financial consultants. Features fiber-ready infrastructure, dedicated high-speed elevator access, and peaceful executive work zones.
+            </p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-4 border-t border-slateBorder/60">
+              <div class="p-3 rounded-lg bg-obsidian/40 border border-slateBorder/40">
+                <span class="text-[10px] uppercase text-coolSilver">Typical Size</span>
+                <p class="text-sm font-semibold text-ivory">~500 Sq. Ft.</p>
+              </div>
+              <div class="p-3 rounded-lg bg-obsidian/40 border border-slateBorder/40">
+                <span class="text-[10px] uppercase text-coolSilver">Status</span>
+                <p class="text-sm font-semibold text-ivory">Semi-Furnished</p>
+              </div>
+              <div class="p-3 rounded-lg bg-obsidian/40 border border-slateBorder/40">
+                <span class="text-[10px] uppercase text-coolSilver">Ideal For</span>
+                <p class="text-sm font-semibold text-ivory">Startups, Law, Agencies</p>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <button onclick="setCalculatorAndScroll('office', 500)" class="text-xs font-semibold tracking-widest text-gold-400 uppercase flex items-center gap-2 hover:text-gold-300">
+                Customize this unit in calculator <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Floor Visualizer Schematic Diagram (Right 5 Cols) -->
+        <div class="lg:col-span-5 glass-panel p-6 rounded-2xl border border-slateBorder flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between pb-4 mb-4 border-b border-slateBorder">
+              <span class="text-xs uppercase tracking-widest text-gold-400 font-semibold">Building Elevation Stack</span>
+              <span class="text-[11px] text-coolSilver">Interactive Floor Plan</span>
+            </div>
+
+            <div class="space-y-3">
+              <!-- Level 4-5 -->
+              <div class="floor-row p-3 rounded-lg border border-slateBorder/50 bg-slateSurface/40 hover:border-gold-500/50 hover:bg-slateSurface transition-all cursor-pointer group" onmouseenter="previewFloor('Corporate Penthouse Suites', 'Top-tier executive offices with rooftop view terraces.')">
+                <div class="flex justify-between items-center text-xs">
+                  <span class="font-bold text-ivory group-hover:text-gold-300">Level 04 - 05</span>
+                  <span class="text-[10px] text-coolSilver px-2 py-0.5 rounded bg-obsidian">Executive Suites</span>
+                </div>
+              </div>
+
+              <!-- Level 2-3 -->
+              <div class="floor-row p-3 rounded-lg border border-slateBorder/50 bg-slateSurface/40 hover:border-gold-500/50 hover:bg-slateSurface transition-all cursor-pointer group" onmouseenter="previewFloor('Boutique Agency Hubs', 'Flexible 500 sq ft SOHO office spaces for fast-growing businesses.')">
+                <div class="flex justify-between items-center text-xs">
+                  <span class="font-bold text-ivory group-hover:text-gold-300">Level 02 - 03</span>
+                  <span class="text-[10px] text-coolSilver px-2 py-0.5 rounded bg-obsidian">SOHO & Offices</span>
+                </div>
+              </div>
+
+              <!-- Level 1 -->
+              <div class="floor-row p-3 rounded-lg border border-gold-500/30 bg-gold-500/5 hover:border-gold-500 hover:bg-gold-500/10 transition-all cursor-pointer group" onmouseenter="previewFloor('First Floor High-End Retail', 'Showrooms and lifestyle counters with elevated footfall corridor.')">
+                <div class="flex justify-between items-center text-xs">
+                  <span class="font-bold text-gold-300">Level 01</span>
+                  <span class="text-[10px] text-gold-400 font-medium px-2 py-0.5 rounded bg-obsidian border border-gold-500/20">Flagship Retail</span>
+                </div>
+              </div>
+
+              <!-- Ground Floor -->
+              <div class="floor-row p-3 rounded-lg border border-gold-500/40 bg-gold-500/10 hover:border-gold-400 transition-all cursor-pointer group" onmouseenter="previewFloor('Ground Floor Premium Boulevard', 'Double-height glass frontages with immediate road access.')">
+                <div class="flex justify-between items-center text-xs">
+                  <span class="font-bold text-gold-400">Ground Floor</span>
+                  <span class="text-[10px] text-emeraldAccent font-semibold px-2 py-0.5 rounded bg-obsidian border border-emeraldAccent/20">Prime Frontage</span>
+                </div>
+              </div>
+
+              <!-- Parking -->
+              <div class="p-2.5 rounded-lg border border-dashed border-slateBorder/60 bg-obsidian/30 text-center text-[11px] text-coolSilver">
+                Dedicated Ground & Basement Transit Parking
+              </div>
+            </div>
+          </div>
+
+          <!-- Dynamic Floor Hover Note -->
+          <div class="mt-4 p-3 rounded-lg bg-obsidian/60 border border-slateBorder/40">
+            <p id="floor-hover-title" class="text-xs font-semibold text-gold-300">Ground Floor Premium Boulevard</p>
+            <p id="floor-hover-desc" class="text-[11px] text-coolSilver mt-0.5">Double-height glass frontages with immediate road access and maximum footfall.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== SMART INTERACTIVE RENT CALCULATOR ==================== -->
+  <section id="calculator" class="py-24 px-6 md:px-12 relative bg-slateSurface/30 border-t border-slateBorder/50">
+    <div class="max-w-5xl mx-auto space-y-12">
+      
+      <div class="text-center max-w-2xl mx-auto space-y-3">
+        <span class="text-xs font-semibold tracking-[0.25em] text-gold-400 uppercase">Real-Time Estimator</span>
+        <h2 class="font-serif text-3xl md:text-5xl font-light text-ivory">Interactive Cost Calculator</h2>
+        <p class="text-sm text-coolSilver leading-relaxed">
+          Estimate your monthly outlay, security deposit, and suggested space configurations based on Royal Street base rates.
+        </p>
+      </div>
+
+      <div class="glass-panel p-8 md:p-12 rounded-3xl border border-gold-500/20 shadow-2xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          
+          <!-- Controls (7 Cols) -->
+          <div class="lg:col-span-7 space-y-8">
+            <!-- Property Type Selector -->
+            <div>
+              <label class="block text-xs uppercase tracking-widest text-coolSilver font-semibold mb-3">1. Select Unit Type</label>
+              <div class="grid grid-cols-2 gap-4">
+                <label class="cursor-pointer">
+                  <input type="radio" name="calcType" value="retail" checked onchange="updateCalculatorLimits()" class="peer sr-only" />
+                  <div class="p-4 rounded-xl border border-slateBorder bg-obsidian/50 peer-checked:border-gold-500 peer-checked:bg-gold-500/10 transition-all text-center">
+                    <span class="text-lg block mb-1">🛍️</span>
+                    <span class="text-xs font-semibold text-ivory">Retail Counter</span>
+                    <span class="text-[10px] text-coolSilver block mt-0.5">₹50 / sq. ft. base</span>
+                  </div>
+                </label>
+
+                <label class="cursor-pointer">
+                  <input type="radio" name="calcType" value="office" onchange="updateCalculatorLimits()" class="peer sr-only" />
+                  <div class="p-4 rounded-xl border border-slateBorder bg-obsidian/50 peer-checked:border-gold-500 peer-checked:bg-gold-500/10 transition-all text-center">
+                    <span class="text-lg block mb-1">💼</span>
+                    <span class="text-xs font-semibold text-ivory">Office / SOHO</span>
+                    <span class="text-[10px] text-coolSilver block mt-0.5">₹50 / sq. ft. base</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Area Slider -->
+            <div class="space-y-3">
+              <div class="flex justify-between items-center">
+                <label class="text-xs uppercase tracking-widest text-coolSilver font-semibold">2. Space Required (Sq. Ft.)</label>
+                <div class="flex items-center gap-1">
+                  <span id="slider-val-display" class="font-serif text-2xl font-bold text-gold-300">1,000</span>
+                  <span class="text-xs text-coolSilver">sq.ft.</span>
+                </div>
+              </div>
+              <input
+                id="areaSlider"
+                type="range"
+                min="500"
+                max="5000"
+                step="50"
+                value="1000"
+                oninput="handleSliderChange(this.value)"
+                class="w-full"
+              />
+              <div class="flex justify-between text-[10px] text-coolSilver tracking-wider uppercase font-sans">
+                <span id="min-limit-label">Min: 500 Sq.Ft</span>
+                <span id="max-limit-label">Max: 5,000 Sq.Ft</span>
+              </div>
+            </div>
+
+            <!-- Configuration Suitability Tag -->
+            <div class="p-4 rounded-xl bg-obsidian/60 border border-slateBorder flex items-center justify-between">
+              <div>
+                <span class="text-[10px] uppercase tracking-wider text-coolSilver block">Suggested Configuration</span>
+                <span id="config-label" class="text-xs font-semibold text-gold-300">Boutique Retail / Premium Storefront</span>
+              </div>
+              <span class="px-2.5 py-1 rounded bg-gold-500/20 text-gold-400 text-[10px] font-bold tracking-wider uppercase">Optimal</span>
+            </div>
+          </div>
+
+          <!-- Dynamic Output Card (5 Cols) -->
+          <div class="lg:col-span-5 p-8 rounded-2xl bg-gradient-to-br from-obsidian to-slateSurface border border-gold-500/30 flex flex-col justify-between space-y-6">
+            <div>
+              <span class="text-[10px] uppercase tracking-[0.2em] text-coolSilver block mb-1">Estimated Outlay</span>
+              <p class="text-xs text-coolSilver">Estimated based on standard project base lease.</p>
+            </div>
+
+            <div class="space-y-4">
+              <div>
+                <span class="text-xs uppercase text-coolSilver tracking-wider block">Estimated Monthly Rent</span>
+                <div class="flex items-baseline gap-1 mt-1">
+                  <span class="text-sm font-sans text-gold-400">₹</span>
+                  <span id="calc-rent-display" class="font-serif text-4xl sm:text-5xl font-bold text-ivory tracking-tight">50,000</span>
+                  <span class="text-xs text-coolSilver font-sans">/month</span>
+                </div>
+              </div>
+
+              <div class="pt-3 border-t border-slateBorder/60 flex justify-between items-center">
+                <span class="text-xs text-coolSilver">Security Deposit (3 Mo.)</span>
+                <span id="calc-deposit-display" class="font-medium text-sm text-gold-300">₹1,50,000</span>
+              </div>
+            </div>
+
+            <button onclick="lockEstimateAndOpenModal()" class="w-full py-3.5 rounded-full bg-gold-500 text-obsidian text-xs font-bold uppercase tracking-widest hover:bg-gold-400 transition-all shadow-[0_0_20px_rgba(212,175,55,0.3)]">
+              Lock This Estimate & Book Visit
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== STRATEGIC CONNECTIVITY & LOCATION MAP ==================== -->
+  <section id="location" class="py-24 px-6 md:px-12 relative border-t border-slateBorder/50">
+    <div class="max-w-7xl mx-auto space-y-16">
+      
+      <div class="text-center max-w-2xl mx-auto space-y-3">
+        <span class="text-xs font-semibold tracking-[0.25em] text-gold-400 uppercase">Gateway Coordinates</span>
+        <h2 class="font-serif text-3xl md:text-5xl font-light text-ivory">Sector 74A, Airport Road</h2>
+        <p class="text-sm text-coolSilver leading-relaxed">
+          Positioned directly at the crossroads of high-speed transit corridors, ensuring frictionless regional access across Punjab, Haryana, Himachal Pradesh, and Chandigarh.
+        </p>
+      </div>
+
+      <!-- Distance Metrics Cards (Scroll Countup) -->
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+        <div class="p-5 rounded-xl glass-panel text-center space-y-1 border-slateBorder">
+          <p class="font-serif text-3xl font-bold text-gold-400 metric-counter" data-target="0">0</p>
+          <span class="text-[11px] font-sans text-coolSilver uppercase tracking-wider block">KM to NH</span>
+        </div>
+        <div class="p-5 rounded-xl glass-panel text-center space-y-1 border-slateBorder">
+          <p class="font-serif text-3xl font-bold text-gold-400 metric-counter" data-target="8">8</p>
+          <span class="text-[11px] font-sans text-coolSilver uppercase tracking-wider block">KM Max Hospital</span>
+        </div>
+        <div class="p-5 rounded-xl glass-panel text-center space-y-1 border-slateBorder">
+          <p class="font-serif text-3xl font-bold text-gold-400 metric-counter" data-target="10">10</p>
+          <span class="text-[11px] font-sans text-coolSilver uppercase tracking-wider block">KM Int'l Airport</span>
+        </div>
+        <div class="p-5 rounded-xl glass-panel text-center space-y-1 border-slateBorder">
+          <p class="font-serif text-3xl font-bold text-emeraldAccent">0.1 KM</p>
+          <span class="text-[11px] font-sans text-coolSilver uppercase tracking-wider block">PR-6 Corridor</span>
+        </div>
+        <div class="p-5 rounded-xl glass-panel text-center space-y-1 border-slateBorder">
+          <p class="font-serif text-3xl font-bold text-gold-400">4-Way</p>
+          <span class="text-[11px] font-sans text-coolSilver uppercase tracking-wider block">State Gateway</span>
+        </div>
+        <div class="p-5 rounded-xl glass-panel text-center space-y-1 border-slateBorder">
+          <p class="font-serif text-3xl font-bold text-emeraldAccent">100%</p>
+          <span class="text-[11px] font-sans text-coolSilver uppercase tracking-wider block">Road Visibility</span>
+        </div>
+      </div>
+
+      <!-- Schematic Visual Transit Matrix -->
+      <div class="relative glass-panel rounded-3xl p-8 md:p-12 border border-gold-500/20 overflow-hidden">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative z-10">
+          
+          <div class="p-6 rounded-2xl bg-obsidian/70 border border-slateBorder space-y-3 glass-panel-hover">
+            <div class="w-10 h-10 rounded-full bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400">
+              <i data-lucide="plane" class="w-5 h-5"></i>
+            </div>
+            <h4 class="font-serif text-xl font-medium text-ivory">Airport Road Backbone</h4>
+            <p class="text-xs text-coolSilver leading-relaxed">
+              Mohali’s commercial lifeline connecting Zirakpur, IT City, and Chandigarh with continuous vehicular flow.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-obsidian/70 border border-slateBorder space-y-3 glass-panel-hover">
+            <div class="w-10 h-10 rounded-full bg-emeraldAccent/10 border border-emeraldAccent/30 flex items-center justify-center text-emeraldAccent">
+              <i data-lucide="compass" class="w-5 h-5"></i>
+            </div>
+            <h4 class="font-serif text-xl font-medium text-ivory">Upcoming PR-6 Road</h4>
+            <p class="text-xs text-coolSilver leading-relaxed">
+              Strategically situated for exponential appreciation and enhanced arterial traffic from emerging Mohali sectors.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-obsidian/70 border border-slateBorder space-y-3 glass-panel-hover">
+            <div class="w-10 h-10 rounded-full bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400">
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+            </div>
+            <h4 class="font-serif text-xl font-medium text-ivory">Regional Tri-State Access</h4>
+            <p class="text-xs text-coolSilver leading-relaxed">
+              Immediate connection to National Highways reaching Punjab, Haryana, Himachal Pradesh, and Jammu & Kashmir.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== AMENITIES COLLAGE ==================== -->
+  <section id="amenities" class="py-24 px-6 md:px-12 relative bg-slateSurface/20 border-t border-slateBorder/50">
+    <div class="max-w-7xl mx-auto space-y-16">
+      
+      <div class="text-center max-w-2xl mx-auto space-y-3">
+        <span class="text-xs font-semibold tracking-[0.25em] text-gold-400 uppercase">Infrastructure</span>
+        <h2 class="font-serif text-3xl md:text-5xl font-light text-ivory">Engineered For Modern Commerce</h2>
+        <p class="text-sm text-coolSilver leading-relaxed">
+          Curated infrastructure designed to elevate customer experience and streamline operational efficiency.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Amenity 1 -->
+        <div class="p-8 rounded-2xl glass-panel glass-panel-hover space-y-4">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/20 flex items-center justify-center text-gold-400">
+            <i data-lucide="layout-grid" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-medium text-ivory">Wide Frontage & Visibility</h3>
+          <p class="text-xs text-coolSilver leading-relaxed">
+            Double-height glass grid aesthetics ensure your brand captures the gaze of thousands of daily commuters on Airport Road.
+          </p>
+        </div>
+
+        <!-- Amenity 2 -->
+        <div class="p-8 rounded-2xl glass-panel glass-panel-hover space-y-4">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/20 flex items-center justify-center text-gold-400">
+            <i data-lucide="car" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-medium text-ivory">Dedicated Tenant Parking</h3>
+          <p class="text-xs text-coolSilver leading-relaxed">
+            Generous multi-vehicle parking bays on surface and subterranean levels for seamless client and staff access.
+          </p>
+        </div>
+
+        <!-- Amenity 3 -->
+        <div class="p-8 rounded-2xl glass-panel glass-panel-hover space-y-4">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/20 flex items-center justify-center text-gold-400">
+            <i data-lucide="chevrons-up-down" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-medium text-ivory">Rapid Vertical Mobility</h3>
+          <p class="text-xs text-coolSilver leading-relaxed">
+            Equipped with modern high-speed elevators providing rapid, whisper-quiet transit between retail and office floors.
+          </p>
+        </div>
+
+        <!-- Amenity 4 -->
+        <div class="p-8 rounded-2xl glass-panel glass-panel-hover space-y-4">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/20 flex items-center justify-center text-gold-400">
+            <i data-lucide="coffee" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-medium text-ivory">Lifestyle Pantries & Comforts</h3>
+          <p class="text-xs text-coolSilver leading-relaxed">
+            Pristine executive washrooms, pantry zones, and common utility alcoves maintained to 5-star hospitality standards.
+          </p>
+        </div>
+
+        <!-- Amenity 5 -->
+        <div class="p-8 rounded-2xl glass-panel glass-panel-hover space-y-4">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/20 flex items-center justify-center text-gold-400">
+            <i data-lucide="shield-check" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-medium text-ivory">Enterprise Security</h3>
+          <p class="text-xs text-coolSilver leading-relaxed">
+            24/7 CCTV surveillance, digital check-in protocols, and on-site security personnel safeguarding your business assets.
+          </p>
+        </div>
+
+        <!-- Amenity 6 -->
+        <div class="p-8 rounded-2xl glass-panel glass-panel-hover space-y-4">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/20 flex items-center justify-center text-gold-400">
+            <i data-lucide="zap" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-medium text-ivory">100% Power Continuity</h3>
+          <p class="text-xs text-coolSilver leading-relaxed">
+            Heavy-duty generator backup systems guaranteeing non-stop commercial operations without interruption.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== LEAD GENERATION & FOOTER ==================== -->
+  <footer class="py-20 px-6 md:px-12 relative border-t border-slateBorder bg-obsidian">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12">
+      
+      <!-- Company & Narrative (5 Cols) -->
+      <div class="lg:col-span-5 space-y-6">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full border border-gold-500/40 flex items-center justify-center bg-slateSurface/60">
+            <span class="font-serif text-lg font-bold text-gold-400">RS</span>
+          </div>
+          <div>
+            <span class="font-serif text-xl tracking-widest font-medium text-ivory uppercase">Royal Street</span>
+            <span class="text-[9px] uppercase tracking-[0.25em] text-coolSilver block">Sector 74A · Mohali</span>
+          </div>
+        </div>
+
+        <p class="text-xs text-coolSilver leading-relaxed max-w-sm">
+          A landmark commercial development redefining accessibility and luxury on Airport Road. Marketed exclusively by Siddhi Vinayak Real Estate.
+        </p>
+
+        <div class="text-xs text-coolSilver/80 space-y-1">
+          <p><strong>Strategic Partner:</strong> Siddhi Vinayak Real Estate</p>
+          <p><strong>Direct Helpline:</strong> +91 97808 91331</p>
+        </div>
+      </div>
+
+      <!-- Quick Links (3 Cols) -->
+      <div class="lg:col-span-3 space-y-3">
+        <h5 class="text-xs uppercase tracking-widest text-gold-400 font-semibold">Navigation</h5>
+        <ul class="text-xs text-coolSilver space-y-2">
+          <li><a href="#concept" class="hover:text-gold-300 transition-colors">The Concept</a></li>
+          <li><a href="#spaces" class="hover:text-gold-300 transition-colors">Retail Counters (~1,000 sq ft)</a></li>
+          <li><a href="#spaces" class="hover:text-gold-300 transition-colors">Office & SOHO Suites (~500 sq ft)</a></li>
+          <li><a href="#calculator" class="hover:text-gold-300 transition-colors">Interactive Cost Estimator</a></li>
+          <li><a href="#location" class="hover:text-gold-300 transition-colors">Sector 74A Connectivity</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Inquire Form (4 Cols) -->
+      <div class="lg:col-span-4 p-6 rounded-2xl glass-panel border border-slateBorder space-y-4">
+        <h5 class="text-xs uppercase tracking-widest text-gold-400 font-semibold">Book an Exclusive Site Visit</h5>
+        <form onsubmit="handleQuickInquiry(event)" class="space-y-3">
+          <input
+            type="text"
+            required
+            placeholder="Your Name"
+            class="w-full px-4 py-2.5 text-xs bg-obsidian/70 rounded-lg border border-slateBorder text-ivory placeholder-coolSilver/50 focus:outline-none focus:border-gold-500 transition-colors"
+          />
+          <input
+            type="tel"
+            required
+            placeholder="Phone Number (+91)"
+            class="w-full px-4 py-2.5 text-xs bg-obsidian/70 rounded-lg border border-slateBorder text-ivory placeholder-coolSilver/50 focus:outline-none focus:border-gold-500 transition-colors"
+          />
+          <button type="submit" class="w-full py-2.5 rounded-lg bg-gold-500 text-obsidian text-xs font-bold uppercase tracking-wider hover:bg-gold-400 transition-all">
+            Request Callback
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="max-w-7xl mx-auto pt-12 mt-12 border-t border-slateBorder/40 flex flex-col sm:flex-row justify-between items-center text-[11px] text-coolSilver/60 gap-4">
+      <p>© 2026 Royal Street Mohali. All rights reserved.</p>
+      <p>Marketed by Siddhi Vinayak Real Estate · Designed for Commercial Excellence</p>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP CTA ==================== -->
+  <a
+    href="https://wa.me/919780891331?text=Hi,%20I%20am%20interested%20in%20leasing%20space%20at%20Royal%20Street%20Mohali%20(Sector%2074A)."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="fixed bottom-6 right-6 z-40 flex items-center gap-2.5 px-4 py-3 rounded-full bg-[#25D366] text-white shadow-[0_4px_25px_rgba(37,211,102,0.4)] hover:scale-105 hover:bg-[#20ba59] transition-all duration-300 group"
+    aria-label="Chat on WhatsApp"
+  >
+    <i data-lucide="message-circle" class="w-5 h-5 fill-current"></i>
+    <span class="text-xs font-bold tracking-wide hidden md:inline">Chat: +91 97808 91331</span>
+  </a>
+
+  <!-- ==================== INQUIRY MODAL POPUP ==================== -->
+  <div id="inquiry-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-obsidian/85 backdrop-blur-md opacity-0 pointer-events-none transition-all duration-300">
+    <div class="relative w-full max-w-lg glass-panel p-8 md:p-10 rounded-3xl border border-gold-500/30 shadow-2xl scale-95 transition-all duration-300" id="modal-container">
+      
+      <!-- Close Button -->
+      <button onclick="closeModal()" class="absolute top-6 right-6 text-coolSilver hover:text-gold-400 transition-colors">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+
+      <div class="space-y-2 mb-6">
+        <span class="text-[10px] uppercase tracking-[0.25em] text-gold-400 font-semibold">Priority Booking</span>
+        <h3 class="font-serif text-3xl font-medium text-ivory">Begin Your Success Story</h3>
+        <p class="text-xs text-coolSilver">Schedule an accompanied site inspection with our commercial advisory team.</p>
+      </div>
+
+      <form id="modal-inquiry-form" onsubmit="handleModalSubmit(event)" class="space-y-4">
+        <div>
+          <label class="block text-[11px] uppercase tracking-wider text-coolSilver mb-1">Full Name</label>
+          <input type="text" id="modal-name" required placeholder="e.g. Vikram Sharma" class="w-full px-4 py-3 text-xs bg-obsidian/70 rounded-xl border border-slateBorder text-ivory placeholder-coolSilver/40 focus:outline-none focus:border-gold-500 transition-colors" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-[11px] uppercase tracking-wider text-coolSilver mb-1">Phone Number</label>
+            <input type="tel" id="modal-phone" required placeholder="+91 98765 43210" class="w-full px-4 py-3 text-xs bg-obsidian/70 rounded-xl border border-slateBorder text-ivory placeholder-coolSilver/40 focus:outline-none focus:border-gold-500 transition-colors" />
+          </div>
+          <div>
+            <label class="block text-[11px] uppercase tracking-wider text-coolSilver mb-1">Email Address</label>
+            <input type="email" id="modal-email" required placeholder="vikram@enterprise.com" class="w-full px-4 py-3 text-xs bg-obsidian/70 rounded-xl border border-slateBorder text-ivory placeholder-coolSilver/40 focus:outline-none focus:border-gold-500 transition-colors" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-[11px] uppercase tracking-wider text-coolSilver mb-1">Space Interest</label>
+          <select id="modal-space-select" class="w-full px-4 py-3 text-xs bg-obsidian/70 rounded-xl border border-slateBorder text-ivory focus:outline-none focus:border-gold-500 transition-colors">
+            <option value="Retail Counter (1000+ sq ft)">🛍️ Retail Counter (~1,000 sq ft)</option>
+            <option value="Office / SOHO Suite (500 sq ft)">💼 Office / SOHO Suite (~500 sq ft)</option>
+            <option value="Anchor Store / Mega Suite (2000+ sq ft)">🏢 Anchor Store / Mega Suite (2,000+ sq ft)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-[11px] uppercase tracking-wider text-coolSilver mb-1">Message / Notes (Optional)</label>
+          <textarea id="modal-message" rows="2" placeholder="Tell us about your brand or specific move-in schedule..." class="w-full px-4 py-2.5 text-xs bg-obsidian/70 rounded-xl border border-slateBorder text-ivory placeholder-coolSilver/40 focus:outline-none focus:border-gold-500 transition-colors resize-none"></textarea>
+        </div>
+
+        <button type="submit" id="modal-submit-btn" class="w-full py-3.5 rounded-full bg-gold-500 text-obsidian text-xs font-bold uppercase tracking-widest hover:bg-gold-400 transition-all shadow-[0_0_20px_rgba(212,175,55,0.3)] flex items-center justify-center gap-2">
+          <span>Confirm & Request Callback</span>
+        </button>
+      </form>
+
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="fixed top-6 right-6 z-50 transform translate-y-[-100px] opacity-0 transition-all duration-500 max-w-md w-full p-4 rounded-2xl glass-panel border border-gold-400 shadow-2xl flex items-start gap-3">
+    <div class="p-2 rounded-full bg-gold-500 text-obsidian flex-shrink-0">
+      <i data-lucide="check" class="w-4 h-4"></i>
+    </div>
+    <div class="space-y-1">
+      <h6 class="text-xs font-bold text-ivory uppercase tracking-wider">Inquiry Received Successfully</h6>
+      <p id="toast-message" class="text-[11px] text-coolSilver leading-normal"></p>
+    </div>
+  </div>
+
+  <!-- ==================== COOKIE BANNER ==================== -->
+  <div id="cookie-banner" class="fixed bottom-0 left-0 right-0 z-30 p-4 bg-obsidian/95 border-t border-slateBorder backdrop-blur-lg transform transition-transform duration-500">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-xs text-coolSilver text-center sm:text-left">
+        We utilize essential performance cookies to ensure you experience effortless interactive navigation at Royal Street Mohali.
+      </p>
+      <div class="flex items-center gap-3">
+        <button onclick="dismissCookies()" class="text-xs uppercase tracking-wider text-coolSilver hover:text-ivory px-4 py-2">
+          Preferences
+        </button>
+        <button onclick="dismissCookies()" class="text-xs uppercase font-bold tracking-wider bg-gold-500 text-obsidian px-5 py-2 rounded-full hover:bg-gold-400 transition-all">
+          Accept All
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== APPLICATION SCRIPTS ==================== -->
+  <script>
+    // Initialize Lucide Icons
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      initGSAPAnimations();
+    });
+
+    // Header scroll background effect
+    window.addEventListener('scroll', () => {
+      const header = document.getElementById('main-header');
+      if (window.scrollY > 40) {
+        header.classList.add('bg-obsidian/85', 'backdrop-blur-xl', 'border-b', 'border-slateBorder/50', 'py-3');
+        header.classList.remove('py-5');
+      } else {
+        header.classList.remove('bg-obsidian/85', 'backdrop-blur-xl', 'border-b', 'border-slateBorder/50', 'py-3');
+        header.classList.add('py-5');
+      }
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    let isMenuOpen = false;
+
+    mobileMenuBtn.addEventListener('click', () => {
+      isMenuOpen = !isMenuOpen;
+      if (isMenuOpen) {
+        mobileMenu.classList.remove('opacity-0', 'pointer-events-none');
+        mobileMenu.classList.add('opacity-100', 'pointer-events-auto');
+      } else {
+        closeMobileMenu();
+      }
+    });
+
+    function closeMobileMenu() {
+      isMenuOpen = false;
+      mobileMenu.classList.add('opacity-0', 'pointer-events-none');
+      mobileMenu.classList.remove('opacity-100', 'pointer-events-auto');
+    }
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // Space Typology Switcher
+    function switchSpaceTab(type) {
+      const tabRetail = document.getElementById('tab-retail');
+      const tabOffice = document.getElementById('tab-office');
+      const cardRetail = document.getElementById('card-retail');
+      const cardOffice = document.getElementById('card-office');
+
+      if (type === 'retail') {
+        tabRetail.className = "px-6 py-2.5 rounded-full text-xs font-semibold tracking-wider transition-all duration-300 bg-gold-500 text-obsidian shadow-md";
+        tabOffice.className = "px-6 py-2.5 rounded-full text-xs font-semibold tracking-wider text-coolSilver hover:text-ivory transition-all duration-300";
+        cardRetail.classList.remove('hidden');
+        cardOffice.classList.add('hidden');
+      } else {
+        tabOffice.className = "px-6 py-2.5 rounded-full text-xs font-semibold tracking-wider transition-all duration-300 bg-gold-500 text-obsidian shadow-md";
+        tabRetail.className = "px-6 py-2.5 rounded-full text-xs font-semibold tracking-wider text-coolSilver hover:text-ivory transition-all duration-300";
+        cardOffice.classList.remove('hidden');
+        cardRetail.classList.add('hidden');
+      }
+    }
+
+    // Interactive Floor Visualizer Preview
+    function previewFloor(title, description) {
+      document.getElementById('floor-hover-title').textContent = title;
+      document.getElementById('floor-hover-desc').textContent = description;
+    }
+
+    // Rent Calculator Logic
+    const RATE_PER_SQFT = 50; // Base ₹50/sq. ft.
+
+    function handleSliderChange(val) {
+      const area = parseInt(val, 10);
+      document.getElementById('slider-val-display').textContent = area.toLocaleString('en-IN');
+      
+      // Calculate Math
+      const rent = area * RATE_PER_SQFT;
+      const deposit = rent * 3;
+
+      document.getElementById('calc-rent-display').textContent = rent.toLocaleString('en-IN');
+      document.getElementById('calc-deposit-display').textContent = '₹' + deposit.toLocaleString('en-IN');
+
+      // Update Suitability Label
+      const configLabel = document.getElementById('config-label');
+      if (area < 800) {
+        configLabel.textContent = "Boutique Outlet / Consultant Studio";
+      } else if (area <= 1800) {
+        configLabel.textContent = "Prime Retail Showroom / Corporate Hub";
+      } else {
+        configLabel.textContent = "Anchor Flagship Store / Regional HQ Mega Suite";
+      }
+    }
+
+    function updateCalculatorLimits() {
+      const type = document.querySelector('input[name="calcType"]:checked').value;
+      const slider = document.getElementById('areaSlider');
+      const minLabel = document.getElementById('min-limit-label');
+      const maxLabel = document.getElementById('max-limit-label');
+
+      if (type === 'retail') {
+        slider.min = "500";
+        slider.max = "5000";
+        slider.value = "1000";
+        minLabel.textContent = "Min: 500 Sq.Ft";
+        maxLabel.textContent = "Max: 5,000 Sq.Ft";
+      } else {
+        slider.min = "300";
+        slider.max = "3000";
+        slider.value = "500";
+        minLabel.textContent = "Min: 300 Sq.Ft";
+        maxLabel.textContent = "Max: 3,000 Sq.Ft";
+      }
+      handleSliderChange(slider.value);
+    }
+
+    function setCalculatorAndScroll(type, areaVal) {
+      const radios = document.getElementsByName('calcType');
+      radios.forEach(r => {
+        if (r.value === type) r.checked = true;
+      });
+      updateCalculatorLimits();
+      const slider = document.getElementById('areaSlider');
+      slider.value = areaVal;
+      handleSliderChange(areaVal);
+
+      document.getElementById('calculator').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Modal Control
+    function openModal() {
+      const modal = document.getElementById('inquiry-modal');
+      const container = document.getElementById('modal-container');
+      modal.classList.remove('opacity-0', 'pointer-events-none');
+      modal.classList.add('opacity-100', 'pointer-events-auto');
+      container.classList.remove('scale-95');
+      container.classList.add('scale-100');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('inquiry-modal');
+      const container = document.getElementById('modal-container');
+      modal.classList.add('opacity-0', 'pointer-events-none');
+      modal.classList.remove('opacity-100', 'pointer-events-auto');
+      container.classList.add('scale-95');
+      container.classList.remove('scale-100');
+    }
+
+    function lockEstimateAndOpenModal() {
+      const currentArea = document.getElementById('slider-val-display').textContent;
+      const type = document.querySelector('input[name="calcType"]:checked').value;
+      const select = document.getElementById('modal-space-select');
+      
+      if (type === 'retail') {
+        select.value = "Retail Counter (1000+ sq ft)";
+      } else {
+        select.value = "Office / SOHO Suite (500 sq ft)";
+      }
+
+      document.getElementById('modal-message').value = `Estimated configuration: ${currentArea} sq.ft. (${type.toUpperCase()}). Please lock this quote.`;
+      openModal();
+    }
+
+    // Toast Notification System
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = message;
+
+      toast.classList.remove('translate-y-[-100px]', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      setTimeout(() => {
+        toast.classList.add('translate-y-[-100px]', 'opacity-0');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 6000);
+    }
+
+    // Form Submissions
+    function handleModalSubmit(e) {
+      e.preventDefault();
+      const submitBtn = document.getElementById('modal-submit-btn');
+      const phone = document.getElementById('modal-phone').value;
+
+      submitBtn.innerHTML = `
+        <svg class="animate-spin -ml-1 mr-2 h-4 w-4 text-obsidian" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+          <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+          <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+        </svg>
+        <span>Locking Priority Allocation...</span>
+      `;
+
+      setTimeout(() => {
+        submitBtn.innerHTML = `<span>Confirm & Request Callback</span>`;
+        closeModal();
+        showToast(`Inquiry received successfully! A Siddhi Vinayak Real Estate advisor will reach you at ${phone} within 2 hours.`);
+        document.getElementById('modal-inquiry-form').reset();
+      }, 1500);
+    }
+
+    function handleQuickInquiry(e) {
+      e.preventDefault();
+      showToast("Thank you! A commercial property specialist will connect with you shortly.");
+      e.target.reset();
+    }
+
+    // Cookie Banner Dismissal
+    function dismissCookies() {
+      document.getElementById('cookie-banner').style.transform = 'translateY(100%)';
+    }
+
+    // GSAP Scroll Animations
+    function initGSAPAnimations() {
+      gsap.registerPlugin(ScrollTrigger);
+
+      // Hero Timeline
+      gsap.from(".hero-stagger", {
+        opacity: 0,
+        y: 40,
+        stagger: 0.15,
+        duration: 1.2,
+        ease: "power3.out"
+      });
+
+      // Section Titles Reveal
+      gsap.utils.toArray("section").forEach(sec => {
+        gsap.from(sec.querySelectorAll("h2, .glass-panel"), {
+          scrollTrigger: {
+            trigger: sec,
+            start: "top 80%",
+          },
+          opacity: 0,
+          y: 35,
+          duration: 0.9,
+          stagger: 0.12,
+          ease: "power2.out"
+        });
+      });
+    }
+  </script>
+</body>
+</html>
